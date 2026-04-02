@@ -3,15 +3,15 @@
 	"id": "computechunks",
 	"version": "${version}",
 	"name": "ComputeChunks",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "This mod is designed to offload chunk gen to the GPU via OpenGL compute shaders",
 	"authors": [
-		"Me!"
+		"Plexescor"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/plexescor/",
+		"sources": "https://github.com/plexescor/computechunks"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/computechunks/icon.png",
 	"environment": "*",
 	"entrypoints": {
